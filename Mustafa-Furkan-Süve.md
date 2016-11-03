@@ -18,4 +18,11 @@ In this part of the project, we added the update, delete insert and select opera
 When update button is clicked, new edit page comes to write a new message. When delete button is clicked, a pop-up asks if the user is sure.
 
 ***
+## Messages Page
 ![messages](http://i.hizliresim.com/dXy9MD.png)
+
+## Message Edit Page
+![messageEdit](http://i.hizliresim.com/2jXpW2.png)
+
+## Message Delete
+![delete](http://i.hizliresim.com/40BNW7.png)
