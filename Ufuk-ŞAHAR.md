@@ -2,7 +2,8 @@
 #Library page has been added.
 ## Basic insert and select operations have been added.
 
-![add and delete](<a href="http://hizliresim.com/PQLgWd"><img src="http://i.hizliresim.com/PQLgWd.png"></a>)
+![add and select operations](<a href="http://hizliresim.com/znPbz4"><img src="http://i.hizliresim.com/znPbz4.png"></a>)
+
 
 # ****Project Milestone #3****
 
