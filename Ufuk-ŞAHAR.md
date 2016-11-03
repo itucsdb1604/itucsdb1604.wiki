@@ -1,8 +1,8 @@
 # ****Project Milestone #4****
 #Library page has been added.
 ## Basic insert and select operations have been added.
-![add and select operations](<a href="http://hizliresim.com/A3RpvL"><img src="http://i.hizliresim.com/A3RpvL.png"></a>)
-![]([url=http://hizliresim.com/A3RpvL][img]http://i.hizliresim.com/A3RpvL.png[/img][/url])
+
+![add and delete](<a href="http://hizliresim.com/PQLgWd"><img src="http://i.hizliresim.com/PQLgWd.png"></a>)
 
 # ****Project Milestone #3****
 
