@@ -10,3 +10,11 @@ Since I used the layout, the navigation bar and th homepage button were added. I
 
 ***
 ![homepage](http://i.hizliresim.com/Mk3ovg.png)
+
+# Milestone 4
+
+In this part of the project, we added the update, delete insert and select operation for a table. I created a message board for admin that he/she can write, update and delete a message. 
+
+When update button is clicked, new edit page comes to write a new message. When delete button is clicked, a pop-up asks if the user is sure.
+
+***
