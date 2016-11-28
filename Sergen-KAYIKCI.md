@@ -19,4 +19,11 @@ I created the edit(UPDATE) page
 ![Timeline Page](http://i.hizliresim.com/5Y5JVR.png)
 ![Timeline Page](http://i.hizliresim.com/pEZ1P0.png)
 
-Delete button is not working yet.
+# Project Milestone 5
+![Timeline Page](http://i.hizliresim.com/X9BlN7.jpg)
+
+![Timeline Page](http://i.hizliresim.com/Nl5GNO.jpg)
+
+![Timeline Page](http://i.hizliresim.com/YqvVp6.jpg)
+
+![Timeline Page](http://i.hizliresim.com/l3k4pX.jpg)
