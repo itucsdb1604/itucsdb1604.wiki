@@ -26,3 +26,20 @@ When update button is clicked, new edit page comes to write a new message. When 
 
 ## Message Delete
 ![delete](http://i.hizliresim.com/40BNW7.png)
+
+# Milestone 5
+
+In this part of the project,  I created a Message List table that has a foreign key for the User table. And I also added another foreign key to the Messages table that refers the Messages List table. 
+
+I added delete and update operation also for Messagelist table like there is in the Messages from the previous milestone.
+
+Here are some screenshots of what I have done.
+
+## List of Messagelists
+![user](http://i.hizliresim.com/d8nDYL.png)
+
+## Messages for a MessagesList of a User
+![message](http://i.hizliresim.com/8Pl5qQ.png)
+
+## Update page for updating the name of the MessageList
+![messageUpdate](http://i.hizliresim.com/DBlqVO.png)
