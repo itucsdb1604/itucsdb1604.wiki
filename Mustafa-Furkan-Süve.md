@@ -33,7 +33,7 @@ In this part of the project,  I created a Message List table that has a foreign 
 
 I added delete and update operation also for Messagelist table like there is in the Messages from the previous milestone.
 In delete operations; if a table is deleted, all the other tables having foreign key on the deleted table will also be deleted.
-
+***
 Here are some screenshots of what I have done.
 
 ## List of Messagelists
