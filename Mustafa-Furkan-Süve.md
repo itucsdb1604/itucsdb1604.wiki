@@ -44,3 +44,6 @@ Here are some screenshots of what I have done.
 
 ## Update page for updating the name of the MessageList
 ![messageUpdate](http://i.hizliresim.com/DBlqVO.png)
+
+## Add new Message List page
+![listAdd](http://i.hizliresim.com/LZp0a0.png)
